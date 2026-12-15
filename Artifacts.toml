@@ -1,174 +1,174 @@
 [[smf]]
 arch = "aarch64"
-git-tree-sha1 = "a4eec0d1e77757c4a4fdbc5d9bc72ecf7b2bb857"
+git-tree-sha1 = "db3a5953d3ec42ec84809b8bca5462e437e440fa"
 os = "macos"
 
     [[smf.download]]
-    sha256 = "4bf663f555f38df34fea2dc0db5fd52a420b308e65df82079b9a7612857775ec"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "b7b36d761b029187ac42a12ebe0c15f1298f3ed4a0a56cba20ffd7a5573885f4"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-apple-darwin.tar.gz"
 [[smf]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1314f7aaa14f4e567a4a18388e02a6a26387a82e"
+git-tree-sha1 = "94f3f1781a8ea92c8f7ffb657b4d2c235090a9fc"
 libc = "glibc"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "6b69a55490daa8181ee803ac4051a5d497c8018dac6ee7e5089b5e4e7e7b44c5"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "307526897ea576b8a533cb773f48af1ff076bed5f7eb6ccb37b532ee50e5f1a2"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-linux-gnu-cxx11.tar.gz"
 [[smf]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "117da6fe04aeb121b93b1576f714a8e17be11cd4"
+git-tree-sha1 = "18061ad694dc08d9305c8f7334a3127f1000aaad"
 libc = "musl"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "a97bf4cf47927a940543efe7ec29dd989507a986e2662ed5a5a4ed2fcc1f2d69"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "8250977f1cd13c36bc17a0bf18964d6a7bbdd4ec37aee7b885898ff899eed264"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-linux-musl-cxx11.tar.gz"
 [[smf]]
 arch = "aarch64"
-git-tree-sha1 = "148b23eacc421ba96f6bdf85afeafa60448059fb"
+git-tree-sha1 = "6b303714e42543a4684a10e4698a169b8d5a2430"
 os = "freebsd"
 
     [[smf.download]]
-    sha256 = "50dbd084ccf3f74f5949c5fce000bdd1fb80b795b063d85dd7bd4623761b4f2c"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "a28d468208aee9902ee6921010860922384a1f553e9517cd94a7169bd0adc0a6"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.aarch64-unknown-freebsd.tar.gz"
 [[smf]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "79a142be15568800bb3f4fa88cbb8d6c00f67012"
+git-tree-sha1 = "4e48484426c6ed8ef253bd29cddc53a1f1e8924e"
 libc = "glibc"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "3d4261d1fe8e2779b2ba48949ac5dab433240917abf683b07f6006540539f241"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "08f3a9c16a0a1c52c1c6990b138064f76657357fa9c38f293aec1beaebe2dd94"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[smf]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "984832f79c7828123cc5fa8c73d57cf14f6391d8"
+git-tree-sha1 = "d26607d4d12cdf62f81fd24f2455492d8056e0fc"
 libc = "musl"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "964b847fe2dfd84dc901e2130c1e125fdb0da6786d527ca89b3a3119bb30a4df"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "165e9f74dbbbd07e44d0ec72acf7fd084f1847762c794166673c7dc2e3d385be"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[smf]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9b4d22a6c83b6daa499281510cd186a86781849b"
+git-tree-sha1 = "8fe84b76bdbf3ad72ef39286b1d700be7bd41f1f"
 libc = "glibc"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "54da8fa5ad6252e1585b3a131d5c46fccbae145d3c7185837f5a02534c775ba5"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "0d2474035bdf6410047f1c8f34e9f2579c85383e48265a0de5dcdd0fa3011793"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[smf]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8858d4216f3612db6a7e0a6174aaee4f63e388b4"
+git-tree-sha1 = "bf69d85d4799d9d9f744b5e65fb8f36e983672fb"
 libc = "musl"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "4ba3e0bf5a330642d5bcad0824ba50f60661472e34336587b9df7b1e54061523"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "0d8030cae8cb8edcabd7ac83d6736f20908c0bcda4cc00d6ebe25c25deb298e0"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[smf]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d23dccd2162556ec162d757629b5a827f81d6d0d"
+git-tree-sha1 = "f3005af9e1aa4e63e60ada775e0417a88c6e6450"
 libc = "glibc"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "56308d81876c24bc4ef17deb017e5975ff2ea437f25bd8a3a4f321c6b396dbeb"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "1342b493e2f26c0f9d4cea934f6ba421e46d5f7d57014304b18d8e85bf9324f2"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.i686-linux-gnu-cxx11.tar.gz"
 [[smf]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1151c767129a08938970c74296194fd2badd9ff0"
+git-tree-sha1 = "cbab9656b2bda1d5246c521d85e5c1af1ab8d603"
 libc = "musl"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "7a2316890abe28bff2e90fecc8b767563a0fc781dc8b8df6a70dc5e18a08f554"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "4f5e4058399c9680d35a90440382bf532d560decdb013659c548cf7e756bd08b"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.i686-linux-musl-cxx11.tar.gz"
 [[smf]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "af04ee5aecf040695b10696f72b1105bfa2ac235"
+git-tree-sha1 = "e57635c2275f276ffe5a7d7c61d0486b81d61e32"
 os = "windows"
 
     [[smf.download]]
-    sha256 = "a4b4dc04c53372aadd21b742b1026cb194b5c47e8d17f9c560c6ec0428949e63"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "7fdb0ffc3a200c24717241ad7a0b54f3680ad184bf7711c55f12f7b76daa40e9"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.i686-w64-mingw32-cxx11.tar.gz"
 [[smf]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c5b1652743517d95a8ba514907f0647067b92dc7"
+git-tree-sha1 = "3f34e055d105dcfc5bcd5a3618f224862a2bfe66"
 libc = "glibc"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "b78c9967eef1778d739bfed6f90519c29ba493159af81b9dce0a58fbf4660e6f"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "a7f0afcf793c3ea6257b409e83b33a652cb3dcf7a29b24c1b8bde8285ededd4b"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[smf]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fe6014d9cd1750f53e1e1f39cc8eba9302e8a4a2"
+git-tree-sha1 = "d68d594dac58400ca5f9dde01d337e6d8bae5a83"
 libc = "glibc"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "356c17db46e2c9799dbd4f132a4ee7e2c510bfa592a8377dbac0baa5df66fb56"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "117c6e59d37b36c5ee9bfe10fe85e5d28ca9e144a82a6ab6e5e80920960bf908"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.riscv64-linux-gnu-cxx11.tar.gz"
 [[smf]]
 arch = "x86_64"
-git-tree-sha1 = "f141a1a21da4a84567d55b8abb26601d0048c628"
+git-tree-sha1 = "a5130e597e99be1c9dc5a945947d908f64ece918"
 os = "macos"
 
     [[smf.download]]
-    sha256 = "cbe65767ebd7d59c4b29facf0a73a8b8e815376787d25b25879ed2e449d39dd9"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "01828cd62de9e52d29642b37801163de4e45c0e003fc5428c27d986290c1c96b"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-apple-darwin.tar.gz"
 [[smf]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8055f37bfbfdacc8d5c8082586a98ba28f12b722"
+git-tree-sha1 = "3fb86a9fdee3bed39c2e5199abccbbcc93ae2bc8"
 libc = "glibc"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "6696da0157315543ae643ccfa03573651a95e45a0c8e4bbef2c0495381b70e8a"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "7615b9811e361f9c02425ad966ffa88b2f988fe3fea2a448ace3ada0744da4a2"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-linux-gnu-cxx11.tar.gz"
 [[smf]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e39b7a3e3a107b51f43c1f5ad773aa3146fcd43a"
+git-tree-sha1 = "6e47bef4a60dc26ab3cc030cefc6a831b8b6fdca"
 libc = "musl"
 os = "linux"
 
     [[smf.download]]
-    sha256 = "ace14cdb1440f520c032b7c3960e4cf3508bac163e7405b3fb30823816ae57d9"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "7ca2db929d30c87410ffc90b6a79a5d23ca2aa404dbfc8ec4af6017b0cd63c10"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-linux-musl-cxx11.tar.gz"
 [[smf]]
 arch = "x86_64"
-git-tree-sha1 = "027be3ac920384afb1db51411722f6b0fb37f85b"
+git-tree-sha1 = "cf16dbca5d6f1846b4abf654818809692e4e089b"
 os = "freebsd"
 
     [[smf.download]]
-    sha256 = "76cec450a67327d88c81f14d0db5d8873f52a02d2355d873035bd854afd6b4bb"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "211540a82711080bdd3f8ceefca030399bb171c3cc9852bc6ebe43736c0847e7"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-unknown-freebsd.tar.gz"
 [[smf]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "816915479ef6baa3bfee9daecae871ae88b123c4"
+git-tree-sha1 = "8bb8750d08f52573dfd948ce2b091516ebd26807"
 os = "windows"
 
     [[smf.download]]
-    sha256 = "d2dc2859215898e79ffe57260181dcc657e5640a5053c71c0791ad437af3b7b5"
-    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.2.3+0/smf.v0.2.3.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "e727c7a90d8ae210518a7e467f2b9da003b4028944e4d984aa116996ddd11d99"
+    url = "https://github.com/JuliaBinaryWrappers/smf_jll.jl/releases/download/smf-v0.3.4+0/smf.v0.3.4.x86_64-w64-mingw32-cxx11.tar.gz"
