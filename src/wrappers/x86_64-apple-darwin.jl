@@ -11,7 +11,7 @@ function __init__()
     JLLWrappers.@generate_init_header(OpenBLAS32_jll, SuiteSparse32_jll, LLVMOpenMP_jll)
     JLLWrappers.@init_library_product(
         libsmf_c,
-        "lib/libsmf_c.0.3.4.dylib",
+        "lib/libsmf_c.0.3.6.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
